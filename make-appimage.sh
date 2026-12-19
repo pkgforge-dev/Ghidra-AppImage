@@ -22,7 +22,7 @@ native_bins=$(find ./AppDir/bin -type f -exec sh -c '
 ' sh {} +)
 
 # Deploy dependencies
-quick-sharun /usr/bin/ghid* /usr/bin/bash $native_bins /usr/lib/jvm/java*
+quick-sharun /usr/bin/ghid* /usr/bin/bash $native_bins /usr/lib/jvm/jbr*
 
 # the launchers copied from /usr/bin need to resolve the support directory
 ln -sfn support/analyzeHeadless ./AppDir/bin/ghidra-analyzeHeadless
